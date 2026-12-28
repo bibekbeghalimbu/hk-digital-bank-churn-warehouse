@@ -2,7 +2,7 @@
 
 An end-to-end FinTech analytics project built to diagnose customer attrition and quantify at-risk deposit balances using a **PostgreSQL star-schema data warehouse** and an interactive **Power BI executive dashboard**.
 
-![Dashboard Preview](images/imagesdashboard_overview.png)
+![Dashboard Preview]("D:\hk-digital-bank-churn-warehouse\images\imagesdashboard_overview.png")
 
 ---
 
